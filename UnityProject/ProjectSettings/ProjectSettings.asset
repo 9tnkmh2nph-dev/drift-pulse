@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 4d068fa6e08e48738b3a2368cf369f11
+  companyName: Drift Pulse
+  productName: Drift Pulse
+  defaultScreenOrientation: 1
+  defaultInterfaceOrientation: 1
+  AndroidMinSdkVersion: 24
+  AndroidTargetSdkVersion: 35
+  AndroidTargetArchitectures: 2
+  AndroidApplicationEntry: 1
+  AndroidBundleVersionCode: 1
+  AndroidUseCustomKeystore: 0
+  bundleVersion: 0.28.4
+  applicationIdentifier:
+    Android: com.driftpulse.game
+    iPhone: com.driftpulse.game
+  scriptingBackend:
+    Android: 1
+    iPhone: 1
+  apiCompatibilityLevelPerPlatform: {}
+  scriptingDefineSymbols: {}
+  managedStrippingLevel:
+    Android: 1
+    iPhone: 1
+  forceInternetPermission: 1
+  runInBackground: 0
+  usePlayerLog: 1
+  stripEngineCode: 1
