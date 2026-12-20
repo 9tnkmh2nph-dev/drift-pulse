@@ -9,7 +9,7 @@ PlayerSettings:
   productName: Drift Pulse
   defaultScreenOrientation: 1
   defaultInterfaceOrientation: 1
-  AndroidMinSdkVersion: 24
+  AndroidMinSdkVersion: 26
   AndroidTargetSdkVersion: 35
   AndroidTargetArchitectures: 2
   AndroidApplicationEntry: 1
