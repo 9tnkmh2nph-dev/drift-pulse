@@ -9,6 +9,7 @@
     }
   ],
   "dependencies": {
+    "com.unity.ugui": "2.7.0",
     "com.google.ads.mobile": "10.7.0",
     "net.gree.unity-webview": "https://github.com/gree/unity-webview.git?path=/dist/package-nofragment",
     "com.unity.modules.androidjni": "1.0.0",
